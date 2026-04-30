@@ -1,0 +1,4 @@
+__pycache__/
+.sisyphus/
+tinymist.lock
+*.pdf
